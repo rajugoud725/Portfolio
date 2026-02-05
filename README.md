@@ -1,7 +1,9 @@
 
-  # Portfolio website
+  # Portfolio Website
 
-  This is a code bundle for Portfolio website. The original project is available at https://www.figma.com/design/YZRsjA6icjCFiOHz3ok7as/Portfolio-website.
+  # Live Website:
+  https://rajugoud725.github.io/Portfolio/
+
 
   ## Running the code
 
